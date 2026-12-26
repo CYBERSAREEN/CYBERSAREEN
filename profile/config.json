@@ -1,0 +1,26 @@
+{
+  "username": "CYBERSAREEN",
+  "name": "VEDANT",
+  "role": "Web app pentester who also builds the websites",
+  "location": "Punjab, India",
+  "about": [
+    ["feat: 25 website designs live on Vercel", "today"],
+    ["wip: Burp Suite extensions and web security labs", "this week"],
+    ["feat: PenBox-DMAS, multi-agent vulnerability assessment", "2026"],
+    ["docs: book chapter, Cybersecurity in the Age of AI and IoT", "2025"],
+    ["init: BE Computer Science (Cybersecurity), Chitkara University", "2023"]
+  ],
+  "stack": ["Burp Suite:burpsuite", "Kali Linux:kalilinux", "Wireshark:wireshark", "Metasploit:metasploit", "OWASP:owasp", "Python:python", "Bash:gnubash", "JavaScript:javascript", "TypeScript:typescript", "Node.js:nodedotjs", "React:react", "Next.js:nextdotjs", "Three.js:threedotjs", "Tailwind:tailwindcss", "Supabase:supabase", "Vercel:vercel"],
+  "projects": [
+    { "name": "CyberSecurityTools", "text": "20+ Python tools for network testing and ethical hacking.", "lang": "Python", "tags": ["pentest", "network"] },
+    { "name": "penbox-dmas", "text": "Findings and evaluation code behind the PenBox-DMAS research.", "lang": "Python", "tags": ["research", "multi-agent"] },
+    { "name": "WEBPT", "text": "JS and endpoint recon, Burp logs to HTML, engagement scaffold.", "lang": "Python", "tags": ["web", "recon"] },
+    { "name": "BrainV2", "text": "Second brain for Claude Code on a plain Obsidian vault.", "lang": "Shell", "tags": ["claude-code", "obsidian"] }
+  ],
+  "links": [
+    ["Instagram", "instagram", "https://www.instagram.com/cyber.sareen/"],
+    ["GitHub", "github", "https://github.com/CYBERSAREEN"],
+    ["LinkedIn", "linkedin", "https://www.linkedin.com/in/vedantsareen"],
+    ["Portfolio", "vercel", "https://vedant-sareen.vercel.app"]
+  ]
+}

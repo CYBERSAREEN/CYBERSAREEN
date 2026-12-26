@@ -1,59 +1,10 @@
-<div align="center">
-
-# Vedant Sareen
-
-### Cybersecurity engineer · Web application pentester · AI security developer
-
-I build tools that find vulnerabilities before attackers do, and I write up what I learn along the way.
-
-<br>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-1f2937?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sareen-cybersecurity-477180ved/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-1f2937?style=for-the-badge&logo=vercel&logoColor=white)](https://vedantsareen7180.vercel.app/)
-[![Email](https://img.shields.io/badge/Email-1f2937?style=for-the-badge&logo=gmail&logoColor=white)](mailto:securecybernetics@gmail.com)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-Top_8%25-1f2937?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com)
-
-</div>
-
----
-
-## About
-
-- BE Computer Science (Cybersecurity), Chitkara University, 2023-2027
-- Focus: web application VAPT, security automation, AI-assisted security tooling
-- Published a book chapter (*Cybersecurity in the Age of AI and IoT*, Chapter 14, 2025)
-- Filed a patent for CyberXAgent, a generative AI security model (pending)
-- Currently working through Burp Suite extensions and web labs, and publishing the tooling as I go
-- Open to: security analyst and pentester roles, AI security engineering, research collaborations, bug bounty and CTF teams
-
----
-
-## Toolbox
-
-**Offensive security:** Burp Suite · Nmap · Metasploit · SQLMap · OWASP ZAP · Wireshark · Hashcat · Hydra · Gobuster · Bettercap
-
-**Languages and platforms:** Python · Bash · JavaScript · Node.js · MySQL · Supabase · Vercel · Kali Linux
-
-**Frameworks and standards:** OWASP Top 10 · MITRE ATT&CK · CVSS · CWE/CVE
-
----
-
-## Credentials
-
-| | |
-|---|---|
-| CEH v13 AI | EC-Council, in progress |
-| Certified Ethical Hacker | CyberSecGuru, completed |
-| OSCP | planned 2026 |
-| TryHackMe | top 8% globally |
-
----
-
-<div align="center">
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=CYBERSAREEN&show_icons=true&hide_border=true&theme=default&count_private=false)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=CYBERSAREEN&layout=compact&hide_border=true&theme=default)
-
-<sub>Only authorized targets and lab environments. Tools are published for learning and defensive testing.</sub>
-
-</div>
+<!-- Written by profile/render.mjs. Edit profile/config.json instead. -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" width="100%" alt="VEDANT. Web app pentester who also builds the websites. Punjab, India."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About, as a git log: feat: 25 website designs live on Vercel, today. wip: Burp Suite extensions and web security labs, this week. feat: PenBox-DMAS, multi-agent vulnerability assessment, 2026. docs: book chapter, Cybersecurity in the Age of AI and IoT, 2025. init: BE Computer Science (Cybersecurity), Chitkara University, 2023"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Stack: Burp Suite, Kali Linux, Wireshark, Metasploit, OWASP, Python, Bash, JavaScript, TypeScript, Node.js, React, Next.js, Three.js, Tailwind, Supabase, Vercel"></picture>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Public GitHub stats: 234 commits, 2 PRs, 0 issues, 2 stars, 16 repos"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages in public repos: EJS 27%, HTML 21%, JavaScript 18%, CSS 17%, Other 17%"></picture></p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="266 contributions in the last year. Current streak 0 days. Longest streak 4 days."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img src="profile/cards/projects-light.svg" width="100%" alt="Projects"></picture>
+<p align="center"><a href="https://github.com/CYBERSAREEN/CyberSecurityTools"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img src="profile/cards/project-1-light.svg" width="49%" alt="CyberSecurityTools: 20+ Python tools for network testing and ethical hacking."></picture></a> <a href="https://github.com/CYBERSAREEN/penbox-dmas"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img src="profile/cards/project-2-light.svg" width="49%" alt="penbox-dmas: Findings and evaluation code behind the PenBox-DMAS research."></picture></a> <a href="https://github.com/CYBERSAREEN/WEBPT"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img src="profile/cards/project-3-light.svg" width="49%" alt="WEBPT: JS and endpoint recon, Burp logs to HTML, engagement scaffold."></picture></a> <a href="https://github.com/CYBERSAREEN/BrainV2"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><img src="profile/cards/project-4-light.svg" width="49%" alt="BrainV2: Second brain for Claude Code on a plain Obsidian vault."></picture></a></p>
+<p align="center"><a href="https://www.instagram.com/cyber.sareen/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-instagram-dark.svg"><img src="profile/cards/link-instagram-light.svg" width="23%" alt="Instagram"></picture></a> <a href="https://github.com/CYBERSAREEN"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-github-dark.svg"><img src="profile/cards/link-github-light.svg" width="23%" alt="GitHub"></picture></a> <a href="https://www.linkedin.com/in/vedantsareen"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-linkedin-dark.svg"><img src="profile/cards/link-linkedin-light.svg" width="23%" alt="LinkedIn"></picture></a> <a href="https://vedant-sareen.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-portfolio-dark.svg"><img src="profile/cards/link-portfolio-light.svg" width="23%" alt="Portfolio"></picture></a></p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" width="100%" alt="git push origin main. Everything up-to-date."></picture>
